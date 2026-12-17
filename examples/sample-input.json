@@ -1,0 +1,14 @@
+{
+  "specialty": "zahnarzt",
+  "city": "berlin",
+  "fetchDetails": true,
+  "maxResults": 3,
+  "delaySeconds": 2.0,
+  "proxyConfiguration": {
+    "useApifyProxy": true,
+    "apifyProxyGroups": [
+      "RESIDENTIAL"
+    ],
+    "apifyProxyCountry": "DE"
+  }
+}

@@ -1,0 +1,161 @@
+[
+  {
+    "slug": "gerhard-olaf-wendler",
+    "url": "https://www.jameda.de/profil/gerhard-olaf-wendler",
+    "name": "Gerhard Olaf Wendler",
+    "title_prefix": "Dr. med. dent.",
+    "specialty": "Zahnarzt",
+    "sub_specialties": [
+      "Ästhetische Zahnmedizin",
+      "Kieferorthopädie",
+      "Parodontologie",
+      "Endodontologie"
+    ],
+    "is_sponsored": true,
+    "review_count": 6,
+    "scraped_at": "2026-12-17T09:39:58.882755+00:00",
+    "search_specialty": "zahnarzt",
+    "search_city": "berlin",
+    "address": "Franz-Jacob-Straße 10, Bezirk Lichtenberg, 10369 Berlin",
+    "plz": "10369",
+    "city": "Berlin",
+    "street": "Franz-Jacob-Straße 10",
+    "practice_name": "MVZ Policum Berlin Fennpfuhl - Zahnmedizin",
+    "phones": [
+      "030 86204681171"
+    ],
+    "primary_phone": "+493086204681171",
+    "website": "https://termin.samedi.de/b/policum-berlin-mvz-gmbh-fennpfuhl/1",
+    "languages": [
+      "Deutsch",
+      "Russisch",
+      "Englisch"
+    ],
+    "insurance_types": [
+      "Gesetzliche Krankenkassen",
+      "Private Krankenkassen",
+      "Selbstzahler"
+    ],
+    "opening_hours_text": "Montag 09:00 - 19:00; Dienstag 08:00 - 15:30; Mittwoch 09:00 - 19:00; Donnerstag 08:00 - 15:30; Freitag 08:00 - 13:30",
+    "district": "Bezirk Lichtenberg",
+    "has_details": true,
+    "has_phone": true,
+    "has_address": true,
+    "has_reviews": true,
+    "duplicate_doctor": false,
+    "records_returned": 3,
+    "unique_doctors": 3,
+    "with_details": 3,
+    "with_phone": 3,
+    "with_address": 3,
+    "sponsored_rows": 3,
+    "duplicate_rows": 0
+  },
+  {
+    "slug": "josef-luszpinski",
+    "url": "https://www.jameda.de/profil/josef-luszpinski",
+    "name": "Josef Luszpinski",
+    "title_prefix": null,
+    "specialty": "Zahnarzt",
+    "sub_specialties": [
+      "Parodontologie",
+      "Laserzahnmedizin",
+      "Endodontologie",
+      "Implantologie"
+    ],
+    "is_sponsored": true,
+    "review_count": 45,
+    "scraped_at": "2026-12-17T09:39:58.883206+00:00",
+    "search_specialty": "zahnarzt",
+    "search_city": "berlin",
+    "address": "Schönwalder Allee 26/48b, 13587 Berlin",
+    "plz": "13587",
+    "city": "Berlin",
+    "street": "Schönwalder Allee 26/48b",
+    "practice_name": "Joannesstiftszahnarzt",
+    "phones": [
+      "030 33609826"
+    ],
+    "primary_phone": "+493033609826",
+    "website": "http://www.johannesstiftszahnarzt.de",
+    "languages": [
+      "Deutsch",
+      "Polnisch",
+      "Chinesisch",
+      "Albanisch",
+      "Englisch",
+      "Griechisch",
+      "Russisch",
+      "Ukrainisch"
+    ],
+    "insurance_types": [
+      "Gesetzliche Krankenkassen",
+      "Private Krankenkassen"
+    ],
+    "opening_hours_text": "Montag 13:00 - 17:00; Dienstag 09:00 - 12:00; Donnerstag 09:00 - 12:00; Freitag 09:00 - 13:00",
+    "has_details": true,
+    "has_phone": true,
+    "has_address": true,
+    "has_reviews": true,
+    "duplicate_doctor": false,
+    "records_returned": 3,
+    "unique_doctors": 3,
+    "with_details": 3,
+    "with_phone": 3,
+    "with_address": 3,
+    "sponsored_rows": 3,
+    "duplicate_rows": 0
+  },
+  {
+    "slug": "andreea-krauss",
+    "url": "https://www.jameda.de/profil/andreea-krauss",
+    "name": "Andreea Krauss",
+    "title_prefix": "Doctor-medic stom.",
+    "specialty": "Zahnärztin",
+    "sub_specialties": [
+      "Parodontologie",
+      "Implantologie",
+      "Ästhetische Zahnmedizin",
+      "Prothetik"
+    ],
+    "is_sponsored": true,
+    "review_count": 40,
+    "scraped_at": "2026-12-17T09:39:58.883594+00:00",
+    "search_specialty": "zahnarzt",
+    "search_city": "berlin",
+    "address": "Köpenicker Str. 80-82, Mitte, 10179 Berlin",
+    "plz": "10179",
+    "city": "Berlin",
+    "street": "Köpenicker Str. 80-82",
+    "practice_name": "Praxis Andreea Krauss Zahnärztin",
+    "phones": [
+      "030 27580767"
+    ],
+    "primary_phone": "+493027580767",
+    "website": "https://zakberlin.de/",
+    "languages": [
+      "Deutsch",
+      "Englisch",
+      "Rumänisch"
+    ],
+    "insurance_types": [
+      "Gesetzliche Krankenkassen",
+      "Private Krankenkassen",
+      "Selbstzahler"
+    ],
+    "opening_hours_text": "Montag 08:30 - 19:00; Dienstag 08:30 - 19:00; Mittwoch 08:30 - 19:00; Donnerstag 08:30 - 19:00; Freitag 08:30 - 15:00",
+    "district": "Mitte",
+    "has_details": true,
+    "has_phone": true,
+    "has_address": true,
+    "has_reviews": true,
+    "duplicate_doctor": false,
+    "records_returned": 3,
+    "unique_doctors": 3,
+    "with_details": 3,
+    "with_phone": 3,
+    "with_address": 3,
+    "sponsored_rows": 3,
+    "duplicate_rows": 0
+  }
+]

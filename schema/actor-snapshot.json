@@ -1,0 +1,71 @@
+{
+  "actor": {
+    "id": "eRXV88PrE1Vq87RT2",
+    "fullName": "benthepythondev/jameda-scraper",
+    "title": "🩺 Jameda Scraper - German Doctor Leads & Contacts",
+    "url": "https://apify.com/benthepythondev/jameda-scraper"
+  },
+  "pricing": {
+    "apify-actor-start": {
+      "FREE": 5e-05,
+      "BRONZE": 4.5e-05,
+      "SILVER": 4.25e-05,
+      "GOLD": 4e-05,
+      "PLATINUM": 3.75e-05,
+      "DIAMOND": 3.5e-05
+    },
+    "apify-default-dataset-item": {
+      "FREE": 0.03,
+      "BRONZE": 0.027,
+      "SILVER": 0.0255,
+      "GOLD": 0.024,
+      "PLATINUM": 0.0225,
+      "DIAMOND": 0.021
+    }
+  },
+  "storeOffer": "from $24.00 / 1,000 doctors",
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 3600,
+    "memoryMbytes": 4096
+  },
+  "previousLatestBuild": {
+    "buildId": "V5xp3GGZeltFGlUce",
+    "buildNumber": "1.0.7",
+    "finishedAt": "2026-09-09T12:59:40.920Z",
+    "status": "SUCCEEDED"
+  },
+  "latestBuild": {
+    "buildId": "Mv0bJMmgI9Qmo39XA",
+    "buildNumber": "1.0.8",
+    "finishedAt": "2026-12-17T09:39:27.328Z",
+    "buildTag": "beta",
+    "status": "SUCCEEDED"
+  },
+  "sampleRun": {
+    "runId": "y3k2QqKv1U0Wjk1cV",
+    "datasetId": "SCiW30jTx8FhxuR8J",
+    "input": {
+      "specialty": "zahnarzt",
+      "city": "berlin",
+      "fetchDetails": true,
+      "maxResults": 3,
+      "delaySeconds": 2,
+      "proxyConfiguration": {
+        "useApifyProxy": true,
+        "apifyProxyGroups": [
+          "RESIDENTIAL"
+        ],
+        "apifyProxyCountry": "DE"
+      }
+    },
+    "startedAt": "2026-12-17T09:39:50.484Z",
+    "finishedAt": "2026-12-17T09:40:11.934Z",
+    "status": "SUCCEEDED",
+    "buildId": "Mv0bJMmgI9Qmo39XA",
+    "buildNumber": "1.0.8",
+    "rows": 3,
+    "usageTotalUsd": 0.002932877055709561
+  },
+  "verifiedAt": "2026-12-17"
+}

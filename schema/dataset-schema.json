@@ -1,0 +1,57 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "name",
+          "url",
+          "slug",
+          "specialty",
+          "is_sponsored",
+          "review_count",
+          "search_specialty",
+          "search_city"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "name": {
+            "label": "Name",
+            "format": "text"
+          },
+          "url": {
+            "label": "Url",
+            "format": "link"
+          },
+          "slug": {
+            "label": "Slug",
+            "format": "text"
+          },
+          "specialty": {
+            "label": "Specialty",
+            "format": "text"
+          },
+          "is_sponsored": {
+            "label": "Is Sponsored",
+            "format": "boolean"
+          },
+          "review_count": {
+            "label": "Review Count",
+            "format": "number"
+          },
+          "search_specialty": {
+            "label": "Search Specialty",
+            "format": "text"
+          },
+          "search_city": {
+            "label": "Search City",
+            "format": "text"
+          }
+        }
+      }
+    }
+  }
+}

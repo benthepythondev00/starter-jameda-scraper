@@ -1,0 +1,56 @@
+# Jameda Scraper Starter
+
+> Zero-dependency Python and Node.js CLI starter for the Jameda Scraper Apify Actor. Returns German doctor and medical practice profiles from jameda.de as structured JSON: slug, profile URL, name, title prefix, specialty, sub-specialties, sponsored flag, review count, search context, scraped_at, plus practice name, address parts, phones, primary phone in +49 format, insurance types, languages, website and opening hours, with derived lead flags and run totals. Live sample run returned 3 Berlin dentist rows on 2026-12-17.
+
+## Quick facts
+
+- Product: https://apify.com/benthepythondev/jameda-scraper
+- OpenAPI: https://apify.com/benthepythondev/jameda-scraper/api/openapi
+- Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~jameda-scraper/run-sync-get-dataset-items
+- Auth: Authorization: Bearer $APIFY_TOKEN (free token at https://console.apify.com/settings/integrations)
+- Price on Free plan: $0.00005 Actor Start per GB of memory (minimum one event) plus $0.03 per doctor ($30.00 per 1,000 doctors); Bronze $0.027; Silver $0.0255; Gold $0.024 ($24.00 per 1,000 from the Store page); Platinum $0.0225; Diamond $0.021
+- Source: reads public jameda.de search and profile pages; German residential proxy is built into the default input because jameda blocks datacenter and non-German IPs
+- Default input: {"specialty":"zahnarzt","city":"berlin","fetchDetails":true,"maxResults":3,"delaySeconds":2.0,"proxyConfiguration":{"useApifyProxy":true,"apifyProxyGroups":["RESIDENTIAL"],"apifyProxyCountry":"DE"}}
+- Limits: maxResults 0 to 5000 per search URL (0 means unlimited, schema default 50, starter default 3); delaySeconds 1 to 10; up to 30 listing pages per start URL
+- Output: slug, url, name, title_prefix, specialty, sub_specialties, is_sponsored, review_count, search_specialty, search_city, scraped_at; with fetchDetails: practice_name, address, street, plz, city, district, phones, primary_phone, insurance_types, languages, website, opening_hours_text
+- Derived fields: has_details, has_phone, has_address, has_reviews, duplicate_doctor, records_returned, unique_doctors, with_details, with_phone, with_address, sponsored_rows, duplicate_rows
+- Data quirk: listing cards show only name, specialty, review count and sponsored badge; keep fetchDetails on for address, phone, languages and insurance; review text, star rating and email addresses are not scraped
+- URL shape: jameda profile links moved to /profil/<slug>; the Actor accepts both /profil/<slug> and legacy /<slug>/<specialty>/<city> links
+- Last verified: 2026-12-17 against live actor eRXV88PrE1Vq87RT2, beta build 1.0.8, run y3k2QqKv1U0Wjk1cV (3 rows, dataset SCiW30jTx8FhxuR8J)
+
+## Files
+
+- python/jameda_cli.py: Python 3.9+ CLI, zero dependencies
+- node/jameda_cli.mjs: Node.js 18+ CLI, zero dependencies
+- examples/sample-input.json: sample input for the default Berlin dentist search
+- examples/sample-output.json: three real rows from live run y3k2QqKv1U0Wjk1cV on 2026-12-17
+- skills/jameda-scraper-starter/SKILL.md: Agent Skill for coding assistants
+- schema/: input, dataset, output and actor snapshot JSON
+- docs/starter-research.md: live pricing, Store competitor listings, jameda source behavior and data rights notes
+- tests/test_starter.py: offline unit tests
+
+## Example input
+
+{"specialty":"zahnarzt","city":"berlin","fetchDetails":true,"maxResults":3,"delaySeconds":2,"proxyConfiguration":{"useApifyProxy":true,"apifyProxyGroups":["RESIDENTIAL"],"apifyProxyCountry":"DE"}}
+
+## Output fields
+
+slug, url, name, title_prefix, specialty, sub_specialties, is_sponsored, review_count, search_specialty, search_city, scraped_at; optional with fetchDetails: practice_name, address, street, plz, city, district, phones, primary_phone, insurance_types, languages, website, opening_hours_text. The starter adds has_details, has_phone, has_address, has_reviews, duplicate_doctor, records_returned, unique_doctors, with_details, with_phone, with_address, sponsored_rows and duplicate_rows.
+
+## Example commands
+
+python3 python/jameda_cli.py --specialty zahnarzt --city berlin --max-results 20 --output doctors.json --csv doctors.csv
+node node/jameda_cli.mjs --start-url "https://www.jameda.de/hautarzt/hamburg" --no-fetch-details --max-results 20 --csv cards.csv
+python3 python/jameda_cli.py --dry-run
+
+## Cost rule
+
+The starter sends maxTotalChargeUsd equal to ceil(memory / 1024) * $0.00005 + startUrls * maxResults * $0.03 and requests memory=1024. With the default single search and maxResults=3 the worst-case cap is $0.09005; maxResults=20 caps at $0.60005; maxResults=50 caps at $1.50005. Apify charges only for doctor rows actually saved. Use --dry-run to inspect the request before spending.
+
+## Data rights
+
+jameda.de robots.txt allows general crawling of listing and profile pages while disallowing paths such as /bewerten/, /termin-buchen/, /mein-jameda/ and /plz-ort/ (https://www.jameda.de/robots.txt). Contact data is personal data; handle outreach under GDPR and current jameda terms before reuse. The Actor does not log in, submit forms or scrape review text. Preserve url, search_specialty, search_city and scraped_at when republishing rows.
+
+## Attribution
+
+Product: https://apify.com/benthepythondev/jameda-scraper. Source: https://www.jameda.de/. Independent MIT-licensed starter, not an official jameda.de or Apify product.

@@ -1,0 +1,73 @@
+{
+  "title": "Jameda Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "specialty": {
+      "title": "Medical Specialty (Fachgebiet)",
+      "type": "string",
+      "description": "Specialty slug as used on jameda.de (e.g., 'zahnarzt', 'hautarzt', 'orthopaede', 'frauenarzt', 'kinderarzt', 'augenarzt', 'hno-arzt', 'kardiologe', 'urologe', 'neurologe', 'psychotherapeut', 'allgemeinarzt', 'internist'). Required unless startUrls provided.",
+      "editor": "textfield",
+      "prefill": "zahnarzt",
+      "example": "zahnarzt"
+    },
+    "city": {
+      "title": "City (Stadt)",
+      "type": "string",
+      "description": "German city slug, lowercase (e.g., 'berlin', 'muenchen', 'hamburg', 'koeln', 'frankfurt'). Required unless startUrls provided.",
+      "editor": "textfield",
+      "prefill": "berlin",
+      "example": "berlin"
+    },
+    "district": {
+      "title": "District (optional)",
+      "type": "string",
+      "description": "Optional district within the city (e.g., 'mitte', 'kreuzberg', 'schoeneberg' for Berlin).",
+      "editor": "textfield"
+    },
+    "startUrls": {
+      "title": "Start URLs (alternative)",
+      "type": "array",
+      "description": "Direct jameda.de listing URLs (overrides specialty + city + district).",
+      "editor": "stringList",
+      "items": { "type": "string" },
+      "example": ["https://www.jameda.de/zahnarzt/berlin"]
+    },
+    "fetchDetails": {
+      "title": "Fetch Detail Pages",
+      "type": "boolean",
+      "description": "Visit each doctor profile for full address, phone numbers, opening hours, full description. STRONGLY recommended for usable B2B data — listing page only contains name+specialty+review-count.",
+      "default": true
+    },
+    "maxResults": {
+      "title": "Max Results",
+      "type": "integer",
+      "description": "Maximum doctors to scrape (0 = unlimited, default 50).",
+      "minimum": 0,
+      "maximum": 5000,
+      "default": 50,
+      "editor": "number"
+    },
+    "delaySeconds": {
+      "title": "Delay Between Requests (s)",
+      "type": "number",
+      "description": "Polite delay between HTTP requests (default 2s, jameda has stricter rate-limits than most).",
+      "minimum": 1,
+      "maximum": 10,
+      "default": 2.0,
+      "editor": "number"
+    },
+    "proxyConfiguration": {
+      "title": "Proxy Configuration",
+      "type": "object",
+      "description": "REQUIRED: Apify DE residential proxy. jameda.de blocks all datacenter and non-DE IPs.",
+      "editor": "proxy",
+      "default": {
+        "useApifyProxy": true,
+        "apifyProxyGroups": ["RESIDENTIAL"],
+        "apifyProxyCountry": "DE"
+      }
+    }
+  },
+  "required": []
+}
